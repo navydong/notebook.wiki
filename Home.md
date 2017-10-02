@@ -1,2 +1,2 @@
 Welcome to the notebook wiki!
-asds
+记事本
