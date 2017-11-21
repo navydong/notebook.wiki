@@ -75,4 +75,36 @@ let routes = <Route path="/" component={App}>
 | /inbox        | App -> Inbox            |
 | zebra stripes | App -> Inbox -> Message |
 
+**注意，`IndexRoute` 组件没有路径参数path。**    
+
+### 路由跳转 Redirect
+`<Redirect>`组件用于路由的跳转，即用户访问一个路由，会自动跳转到另一个路由。
+```jsx
+<Route path="inbox" component={Inbox}>
+  {/* 从 /inbox/messages/:id 跳转到 /messages/:id */}
+  ＜Redirect from="messages/:id" to="/messages/:id" />
+</Route>
+```
+现在访问/inbox/messages/5，会自动跳转到/messages/5。
+
+### IndexRedirect 组件
+IndexRedirect组件用于访问根路由的时候，将用户重定向到某个子组件。
+```jsx
+<Route path="/" component={App}>
+  ＜IndexRedirect to="/welcome" />
+  <Route path="welcome" component={Welcome} />
+  <Route path="about" component={About} />
+</Route>
+```
+上面代码中，用户访问根路径时，将自动重定向到子组件welcome。
+
+### Link
+相当于 `<a>` 标签  
+
+| 属性           | 功能                    |
+| -------------  |:-------------:          |
+| to             |  访问路径       |
+| activeStyle    |  活动状态样式           |
+| activeClassName|  活动状态类名           |
+|         |  |
 
