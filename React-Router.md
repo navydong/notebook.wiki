@@ -1,5 +1,5 @@
 ### 嵌套路由   
-react组件
+react组件  
 ```jsx
 <Router history={hashHistory}>
   <Route path="/" component={App}>
@@ -44,3 +44,35 @@ let routes = <Route path="/" component={App}>
 <Route path="/comments" ... />
 ```
 上面代码中，路径/comments同时匹配两个规则，第二个规则不会生效。
+
+### 添加首页 IndexRoute
+```jsx
+<Router>
+  <Route path="/" component={App}>
+    <Route path="accounts" component={Accounts}/>
+    <Route path="statements" component={Statements}/>
+  </Route>
+</Router>
+```
+当访问 `/` 时，只加载 `App` , `this.props.children` 为 `undefined` ， 不会加载子组件，可以采用 `{this.props.children || <Home />}` 这种写法，这时，Home明明是Accounts和Statements的同级组件，却没有写在Route中。   
+采用 `IndexRoute` 设置默认加载的组件
+```jsx
+<Router>
+    <Route path="/" component={App}>
+      {/* 当 url 为/时渲染 Dashboard */}
+      <IndexRoute component={Dashboard} />
+      <Route path="about" component={About} />
+      <Route path="inbox" component={Inbox}>
+        <Route path="messages/:id" component={Message} />
+      </Route>
+    </Route>
+  </Router>
+```
+| Url           | 组件                    |
+| ------------- |:-------------:          |
+| /             | App -> Dashboard        |
+| /about        | App -> About            |
+| /inbox        | App -> Inbox            |
+| zebra stripes | App -> Inbox -> Message |
+
+
