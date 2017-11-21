@@ -15,14 +15,15 @@ react组件
 ```
 App组件中使用 `this.props.children` 来占位，标识挂载 `<About />` 
 子路由也可以不写在 `Router` 组件里面，单独传入 `Router` 组件的 `routes` 属性
+
 ```jsx
 let routes = <Route path="/" component={App}>
   <Route path="/repos" component={Repos}/>
   <Route path="/about" component={About}/>
 </Route>;
-
 <Router routes={routes} history={browserHistory}/>
-```jsx
+```
+
 ### path属性
 路由路径是匹配一个（或一部分）URL 的 一个_字符串模式_。大部分的路由路径都可以直接按照字面量理解，除了以下几个特殊的符号：
 - `:paramName` – 匹配一段位于 /、? 或 # 之后的 URL。 命中的部分将被作为一个_参数_
