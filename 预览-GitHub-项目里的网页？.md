@@ -1,4 +1,7 @@
 [怎么预览 GitHub 项目里的网页或 Demo？](https://www.zhihu.com/question/24156818)
 
 
-在项目源代码页面链接前缀那加上http://htmlpreview.github.com/?举个栗子:需要打开的项目页面https://github.com/aisinvon/aisinvon.github.io/blob/master/index.html给加上前缀http://htmlpreview.github.com/?最终链接http://htmlpreview.github.io/?https://github.com/aisinvon/aisinvon.github.io/blob/master/index.html
+在项目源代码页面链接前缀那加上http://htmlpreview.github.com/?
+举个栗子:需要打开的项目页面https://github.com/aisinvon/aisinvon.github.io/blob/master/index.html
+给加上前缀http://htmlpreview.github.com/?
+最终链接http://htmlpreview.github.io/?https://github.com/aisinvon/aisinvon.github.io/blob/master/index.html
