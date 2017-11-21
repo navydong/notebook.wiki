@@ -8,7 +8,7 @@ react组件
 </Router
 ```
 访问`/about`时会先加载`<App />`再加载`<About />`
-```
+```jsx
 <App>
   <About />
 </App>
