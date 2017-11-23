@@ -1,7 +1,7 @@
 ### React组件的生命周期
 ## 组件的生命周期
 
-![](https://github.com/bailicangdu/pxq/blob/master/src/images/react-lifecycle.png)
+![](https://github.com/navydong/notebook/blob/master/imgs/react-lifecycle1.png)
 
 **组件在初始化时会触发5个钩子函数：**
 
