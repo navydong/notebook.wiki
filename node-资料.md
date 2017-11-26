@@ -1,8 +1,12 @@
+- <a href='user-content-后台api接口有三种'>后台api接口有三种</a>
+- <a href='user-content-request对象'>request对象</a>
+
+
 #### 后台api接口有三种
 - json
 - jsonp
 - restful  
     - [RESTful API 设计指南 - 阮一峰](http://www.ruanyifeng.com/blog/2014/05/restful_api.html)
-### request对象
+#### request对象
 - `request.query` 通过get方法从url中传递过来的参数
 - `request.body`  通过post方法从body中传递来的参数，express默认不对body做处理，需要 `body-parser` 这个中间件来处理
