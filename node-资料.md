@@ -1,6 +1,9 @@
 - <a href='user-content-后台api接口有三种'>后台api接口有三种</a>
 - <a href='user-content-request对象'>request对象</a>
 - <a href='user-content-HTTP'>HTTP</a>
+- <a href='user-content-理解中间件'>理解中间件</a>
+
+理解中间件
 
 #### 后台api接口有三种
 - json
@@ -24,3 +27,5 @@ function requestHandler(req, res) {
 server.listen(3000);
 ```
 里面的函数 requestHandler 就是所有http请求的响应函数，即所有的请求都经过这个函数的处理，是所有请求的入口函数。
+
+#### 理解中间件
