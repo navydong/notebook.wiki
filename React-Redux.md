@@ -36,3 +36,6 @@ export default connect(
 #### mapDispathToProps
 > 用来建立 UI 组件的参数到store.dispatch方法的映射
 ####  Provider组件
+#### redux调试工具
+- [ Redux DevTools Extension](https://github.com/zalmoxisus/redux-devtools-extension)   浏览器扩展工具   
+-  [Redux DevTools](https://github.com/gaearon/redux-devtools)
