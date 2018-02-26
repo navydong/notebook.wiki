@@ -1,9 +1,9 @@
 [TOC]
 ## Redux
-- state 状态树
+- state 某一时刻的store（快照）
 - action 描述发生了什么
 - reducer 规定如何更新state
-- store 联系以上
+- store 状态树（保存数据的唯一对象）
 ***
 #### Action
 > Action 是把数据从应用传到 store 的有效载荷(playload) 
