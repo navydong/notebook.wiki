@@ -6,7 +6,7 @@
 - store 状态树（保存数据的唯一对象）
 ***
 #### Action
-> Action 是把数据从应用传到 store 的有效载荷(playload) 
+> Action 是把数据从应用传到 store 的有效载荷(payload) 
 
 - 使用`store.dispatch( )` 将 action 传到 store。
 ```javascript
@@ -26,8 +26,9 @@ function addTodo(text){
 		text: text,
 	}
 }
+// 使用action creater 函数是为了更简单的生成action
 ```
-当调用一个action创建函数时，触发一个dispatch
+- 当调用一个action创建函数时，触发一个dispatch
 ```javascript
 // Flux实现
 function addTodoWithDispatch(text) {
@@ -53,15 +54,14 @@ const initalState= {
 }
 //可以用ES6语法设置state的初始值
 function todoApp(state = initialState, action){
-	switch(action.type){
-		case SET_VISIBLITY_FILTER:
-			return Object.assign({}, state, {
-				visibilityFilter: action.filter
-			})
-		default: 
-			return state
-	}
-	return state
+    switch(action.type){
+	case SET_VISIBLITY_FILTER:
+	    return Object.assign({}, state, {
+		visibilityFilter: action.filter
+	    })
+	default: 
+	    return state
+    }
 }
 ```
 - combineReducers 用来合并多个reducer
